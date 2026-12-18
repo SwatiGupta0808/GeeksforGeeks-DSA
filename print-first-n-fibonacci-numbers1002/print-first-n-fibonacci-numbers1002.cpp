@@ -3,7 +3,7 @@ class Solution {
     int f(int n,vector<int> &dp)
     {
         if(n<=1)
-            return n;
+            return dp[n]=n;
         if(dp[n]!=-1)
             return dp[n];
         dp[n]=f(n-1,dp)+f(n-2,dp);
@@ -13,8 +13,7 @@ class Solution {
         // code here
         vector<int> ans;
         vector<int> dp(n+1,-1);
-        dp[0]=0;
-        dp[1]=1;
+    
         for(int i=0;i<n;i++)
         {
             int num=f(i,dp);
