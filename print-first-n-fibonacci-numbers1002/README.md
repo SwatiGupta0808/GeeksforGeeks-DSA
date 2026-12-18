@@ -1,4 +1,4 @@
-# First n Fibonacci using Recursion
+# First n Fibonacci using RecursionSolved
 
 - Platform: GeeksforGeeks
 - Language: cpp
