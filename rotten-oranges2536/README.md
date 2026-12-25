@@ -1,4 +1,4 @@
-# Rotten Oranges
+# Rotten OrangesSolved
 
 - Platform: GeeksforGeeks
 - Language: cpp
